@@ -355,8 +355,8 @@
 "slug": "2-4-d-tri-iso-propanolamine-salt",
 "group": "Phenoxy Acids-2,4-D-Amine",
 "sources": 0,
-"products": 2,
-"registrants": 2,
+"products": 3,
+"registrants": 3,
 "prot_until": ""
 },
 {
@@ -505,8 +505,8 @@
 "slug": "abamectin",
 "group": "Organic Acids",
 "sources": 42,
-"products": 63,
-"registrants": 43,
+"products": 64,
+"registrants": 44,
 "prot_until": "2031-11-06"
 },
 {
@@ -1024,7 +1024,7 @@
 "name": "Amitraz",
 "slug": "amitraz",
 "group": "Anilines",
-"sources": 17,
+"sources": 18,
 "products": 5,
 "registrants": 5,
 "prot_until": ""
@@ -1367,7 +1367,7 @@
 "sources": 38,
 "products": 114,
 "registrants": 59,
-"prot_until": "2030-08-22"
+"prot_until": "2031-11-24"
 },
 {
 "n": "BACILLUS AMYLOLIQUEFACIENS STRAIN FZB24",
@@ -1397,7 +1397,7 @@
 "sources": 1,
 "products": 3,
 "registrants": 1,
-"prot_until": "2030-12-10"
+"prot_until": "2031-11-20"
 },
 {
 "n": "BACILLUS SPHAERICUS STRAIN 2362",
@@ -1915,8 +1915,8 @@
 "slug": "bifenazate",
 "group": "Carbamates",
 "sources": 6,
-"products": 10,
-"registrants": 7,
+"products": 11,
+"registrants": 8,
 "prot_until": "2034-05-16"
 },
 {
@@ -2195,8 +2195,8 @@
 "slug": "brodifacoum",
 "group": "Chromenones",
 "sources": 7,
-"products": 52,
-"registrants": 13,
+"products": 54,
+"registrants": 14,
 "prot_until": "2030-03-20"
 },
 {
@@ -2475,7 +2475,7 @@
 "slug": "bromoxynil-present-as-the-octanoate",
 "group": "Nitrile",
 "sources": 0,
-"products": 39,
+"products": 40,
 "registrants": 28,
 "prot_until": "2030-05-14"
 },
@@ -2815,7 +2815,7 @@
 "slug": "carbendazim",
 "group": "Azoles, Oxazoles, Thiazoles",
 "sources": 10,
-"products": 27,
+"products": 28,
 "registrants": 21,
 "prot_until": ""
 },
@@ -3045,8 +3045,8 @@
 "slug": "chlorantraniliprole",
 "group": "Benzamides",
 "sources": 47,
-"products": 52,
-"registrants": 29,
+"products": 53,
+"registrants": 30,
 "prot_until": "2033-12-12"
 },
 {
@@ -3185,7 +3185,7 @@
 "slug": "chlorine-present-as-sodium-dichloroisocyanurate",
 "group": "Mineral-Chlorine",
 "sources": 0,
-"products": 74,
+"products": 75,
 "registrants": 31,
 "prot_until": "2030-12-19"
 },
@@ -3735,7 +3735,7 @@
 "slug": "cloquintocet-mexyl",
 "group": "Phenoxy Acids",
 "sources": 17,
-"products": 67,
+"products": 68,
 "registrants": 38,
 "prot_until": "2030-08-11"
 },
@@ -5315,7 +5315,7 @@
 "slug": "dinotefuran",
 "group": "Guanidines",
 "sources": 9,
-"products": 9,
+"products": 10,
 "registrants": 5,
 "prot_until": "2031-11-06"
 },
@@ -5677,7 +5677,7 @@
 "sources": 0,
 "products": 16,
 "registrants": 13,
-"prot_until": "2031-08-07"
+"prot_until": "2031-11-25"
 },
 {
 "n": "EMULSIFIABLE BOTANICAL OIL",
@@ -6395,7 +6395,7 @@
 "slug": "flonicamid",
 "group": "Pyridines",
 "sources": 9,
-"products": 9,
+"products": 10,
 "registrants": 6,
 "prot_until": "2031-04-17"
 },
@@ -6455,9 +6455,9 @@
 "slug": "fluazifop-p-present-as-the-butyl-ester",
 "group": "Phenoxy Acids-Propionics",
 "sources": 0,
-"products": 22,
+"products": 24,
 "registrants": 15,
-"prot_until": "2031-01-16"
+"prot_until": "2031-11-24"
 },
 {
 "n": "FLUAZIFOP-P-BUTYL",
@@ -6715,8 +6715,8 @@
 "slug": "flutriafol",
 "group": "Triazoles",
 "sources": 16,
-"products": 60,
-"registrants": 31,
+"products": 61,
+"registrants": 32,
 "prot_until": "2027-12-22"
 },
 {
@@ -7145,7 +7145,7 @@
 "slug": "glyphosate-present-as-the-isopropylamine-salt",
 "group": "Glycine",
 "sources": 0,
-"products": 251,
+"products": 252,
 "registrants": 94,
 "prot_until": ""
 },
@@ -7324,7 +7324,7 @@
 "name": "Halosulfuron-Methyl",
 "slug": "halosulfuron-methyl",
 "group": "Sulfonylureas",
-"sources": 5,
+"sources": 4,
 "products": 21,
 "registrants": 19,
 "prot_until": "2027-02-04"
@@ -7744,7 +7744,7 @@
 "name": "Imidacloprid",
 "slug": "imidacloprid",
 "group": "Guanidines",
-"sources": 43,
+"sources": 44,
 "products": 173,
 "registrants": 72,
 "prot_until": "2033-06-23"
@@ -7837,7 +7837,7 @@
 "sources": 6,
 "products": 3,
 "registrants": 2,
-"prot_until": "2029-06-04"
+"prot_until": "2031-11-23"
 },
 {
 "n": "INDOLE ACETIC ACID = IAA",
@@ -8685,7 +8685,7 @@
 "slug": "mcpa-present-as-the-ethyl-hexyl-ester",
 "group": "Phenoxy Acids-MCPA-Ester",
 "sources": 0,
-"products": 77,
+"products": 78,
 "registrants": 37,
 "prot_until": "2030-05-14"
 },
@@ -9197,7 +9197,7 @@
 "sources": 7,
 "products": 27,
 "registrants": 12,
-"prot_until": "2030-01-17"
+"prot_until": "2031-11-24"
 },
 {
 "n": "METALDEHYDE",
@@ -9375,7 +9375,7 @@
 "slug": "methomyl",
 "group": "Oximes-carbamates",
 "sources": 11,
-"products": 31,
+"products": 32,
 "registrants": 21,
 "prot_until": "2029-08-30"
 },
@@ -9395,8 +9395,8 @@
 "slug": "methoxyfenozide",
 "group": "Benzamides",
 "sources": 11,
-"products": 10,
-"registrants": 9,
+"products": 11,
+"registrants": 10,
 "prot_until": "2031-11-11"
 },
 {
@@ -11485,8 +11485,8 @@
 "slug": "picloram-as-the-triisopropanolamine-salt",
 "group": "Anilide/Aniline-Pyrimidine",
 "sources": 0,
-"products": 29,
-"registrants": 19,
+"products": 30,
+"registrants": 20,
 "prot_until": ""
 },
 {
@@ -11585,7 +11585,7 @@
 "slug": "pinoxaden",
 "group": "Azoles, Oxazoles, Thiazoles",
 "sources": 21,
-"products": 31,
+"products": 32,
 "registrants": 20,
 "prot_until": "2030-08-11"
 },
@@ -12205,7 +12205,7 @@
 "slug": "prosulfocarb",
 "group": "",
 "sources": 15,
-"products": 44,
+"products": 45,
 "registrants": 32,
 "prot_until": "2030-12-23"
 },
@@ -12397,7 +12397,7 @@
 "sources": 7,
 "products": 11,
 "registrants": 8,
-"prot_until": "2030-08-13"
+"prot_until": "2031-11-20"
 },
 {
 "n": "PYRIOFENONE",
@@ -12435,8 +12435,8 @@
 "slug": "pyroxasulfone",
 "group": "Azoles, Oxazoles, Thiazoles",
 "sources": 49,
-"products": 75,
-"registrants": 43,
+"products": 76,
+"registrants": 44,
 "prot_until": "2032-07-19"
 },
 {
@@ -12745,8 +12745,8 @@
 "slug": "s-metolachlor",
 "group": "Active",
 "sources": 11,
-"products": 53,
-"registrants": 36,
+"products": 55,
+"registrants": 37,
 "prot_until": "2030-11-07"
 },
 {
@@ -13035,8 +13035,8 @@
 "slug": "sodium-bromide",
 "group": "Mineral-Bromide",
 "sources": 0,
-"products": 5,
-"registrants": 4,
+"products": 6,
+"registrants": 5,
 "prot_until": ""
 },
 {
@@ -13525,7 +13525,7 @@
 "slug": "sulfur-as-elemental-sulfur",
 "group": "Mineral-Sulfur",
 "sources": 0,
-"products": 12,
+"products": 13,
 "registrants": 9,
 "prot_until": ""
 },
@@ -13597,7 +13597,7 @@
 "sources": 0,
 "products": 9,
 "registrants": 6,
-"prot_until": "2030-02-14"
+"prot_until": "2031-11-25"
 },
 {
 "n": "SULPHUR (S) WETTABLE POWDER",
@@ -13845,9 +13845,9 @@
 "slug": "terbutryn",
 "group": "Triazines, Tetrazines",
 "sources": 7,
-"products": 24,
-"registrants": 16,
-"prot_until": ""
+"products": 25,
+"registrants": 17,
+"prot_until": "2031-11-25"
 },
 {
 "n": "TERSPERSE 4894",
@@ -13967,7 +13967,7 @@
 "sources": 1,
 "products": 3,
 "registrants": 2,
-"prot_until": "2031-11-18"
+"prot_until": "2032-05-29"
 },
 {
 "n": "THIABENDAZOLE",
@@ -14305,9 +14305,9 @@
 "slug": "triclopyr",
 "group": "Pyridines",
 "sources": 4,
-"products": 5,
+"products": 6,
 "registrants": 5,
-"prot_until": "2028-03-24"
+"prot_until": "2031-11-24"
 },
 {
 "n": "TRICLOPYR AS THE TRIETHYLAMINE SALT",
@@ -14335,9 +14335,9 @@
 "slug": "triclopyr-present-as-the-butoxyethanol-ester",
 "group": "Pyridine-Pyridinoxy",
 "sources": 0,
-"products": 12,
+"products": 13,
 "registrants": 11,
-"prot_until": ""
+"prot_until": "2031-11-20"
 },
 {
 "n": "TRICLOPYR PRESENT AS THE BUTOXYETHYL ESTER",

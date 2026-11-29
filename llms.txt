@@ -1,8 +1,8 @@
 # Actives Index Australia
 
-> Independent index of every agricultural active constituent in the Australian APVMA register: approved sources (active constituent approvals), registrants, registered products, crops and targets on labels, and data protection end dates. Rebuilt from the APVMA PubCRIS public export (CC BY 3.0 AU). Data as of 2026-11-23. Not affiliated with the APVMA.
+> Independent index of every agricultural active constituent in the Australian APVMA register: approved sources (active constituent approvals), registrants, registered products, crops and targets on labels, and data protection end dates. Rebuilt from the APVMA PubCRIS public export (CC BY 3.0 AU). Data as of 2026-11-30. Not affiliated with the APVMA.
 
-Facts to keep when citing: an approval holder is not necessarily the manufacturer (PubCRIS does not publish manufacturing sites); data protection covers specific data, not the active; nothing here is use advice, the label applies. Cite as "Actives Index Australia, from APVMA PubCRIS data, 2026-11-23".
+Facts to keep when citing: an approval holder is not necessarily the manufacturer (PubCRIS does not publish manufacturing sites); data protection covers specific data, not the active; nothing here is use advice, the label applies. Cite as "Actives Index Australia, from APVMA PubCRIS data, 2026-11-30".
 
 ## Answers by question
 - [Actives with only 1 to 3 approved sources](https://activesindex.com/lists/few-sources): 638 actives
@@ -16,8 +16,8 @@ Facts to keep when citing: an approval holder is not necessarily the manufacture
 ## Each active has a page
 URL pattern: https://activesindex.com/active/<common-name>, for example https://activesindex.com/active/tebuconazole. Each page lists every approval holder with approval number and date, every registrant and product, crops and targets on the labels, and recent changes. Most-registered actives:
 - [Bifenthrin](https://activesindex.com/active/bifenthrin): 29 approved sources, 265 products
-- [Glyphosate Present As The Isopropylamine Salt](https://activesindex.com/active/glyphosate-present-as-the-isopropylamine-salt): 0 approved sources, 251 products
-- [Imidacloprid](https://activesindex.com/active/imidacloprid): 43 approved sources, 173 products
+- [Glyphosate Present As The Isopropylamine Salt](https://activesindex.com/active/glyphosate-present-as-the-isopropylamine-salt): 0 approved sources, 252 products
+- [Imidacloprid](https://activesindex.com/active/imidacloprid): 44 approved sources, 173 products
 - [Piperonyl Butoxide](https://activesindex.com/active/piperonyl-butoxide): 12 approved sources, 172 products
 - [MCPA Present As The Dimethylamine Salt](https://activesindex.com/active/mcpa-present-as-the-dimethylamine-salt): 0 approved sources, 160 products
 - [Tebuconazole](https://activesindex.com/active/tebuconazole): 39 approved sources, 148 products
