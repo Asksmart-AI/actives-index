@@ -1075,9 +1075,9 @@
 "slug": "ammonium-sulphate",
 "group": "Ammonium",
 "sources": 0,
-"products": 39,
-"registrants": 25,
-"prot_until": "2029-08-20"
+"products": 40,
+"registrants": 26,
+"prot_until": "2031-11-30"
 },
 {
 "n": "AMMONIUM THIOCYANATE",
@@ -1775,7 +1775,7 @@
 "slug": "benzalkonium-chloride",
 "group": "Ammonium-Quaternary",
 "sources": 0,
-"products": 127,
+"products": 126,
 "registrants": 54,
 "prot_until": "2030-10-16"
 },
@@ -1927,7 +1927,7 @@
 "sources": 29,
 "products": 265,
 "registrants": 80,
-"prot_until": "2030-11-06"
+"prot_until": "2031-12-02"
 },
 {
 "n": "BIOALLETHRIN",
@@ -2105,7 +2105,7 @@
 "slug": "boron-present-as-disodium-octaborate-tetrahydrate",
 "group": "Mineral-Boron",
 "sources": 0,
-"products": 18,
+"products": 17,
 "registrants": 8,
 "prot_until": "2029-05-03"
 },
@@ -3535,7 +3535,7 @@
 "slug": "clethodim",
 "group": "Cyclohexanedione Oximes",
 "sources": 31,
-"products": 105,
+"products": 107,
 "registrants": 59,
 "prot_until": "2029-10-11"
 },
@@ -3575,8 +3575,8 @@
 "slug": "clodinafop",
 "group": "Acid",
 "sources": 0,
-"products": 9,
-"registrants": 9,
+"products": 10,
+"registrants": 10,
 "prot_until": ""
 },
 {
@@ -3735,7 +3735,7 @@
 "slug": "cloquintocet-mexyl",
 "group": "Phenoxy Acids",
 "sources": 17,
-"products": 68,
+"products": 69,
 "registrants": 38,
 "prot_until": "2030-08-11"
 },
@@ -4245,7 +4245,7 @@
 "slug": "copper-present-as-cuprous-oxide",
 "group": "Mineral-Copper",
 "sources": 0,
-"products": 100,
+"products": 99,
 "registrants": 10,
 "prot_until": "2029-04-04"
 },
@@ -4457,7 +4457,7 @@
 "sources": 2,
 "products": 1,
 "registrants": 1,
-"prot_until": "2030-10-28"
+"prot_until": "2031-12-02"
 },
 {
 "n": "CYCLOBUTRIFLURAM",
@@ -4915,7 +4915,7 @@
 "slug": "dicamba-present-as-the-dimethylamine-salt",
 "group": "Benzoic Acid-Arylaliphatic",
 "sources": 0,
-"products": 141,
+"products": 140,
 "registrants": 47,
 "prot_until": "2029-12-24"
 },
@@ -5315,9 +5315,9 @@
 "slug": "dinotefuran",
 "group": "Guanidines",
 "sources": 9,
-"products": 10,
-"registrants": 5,
-"prot_until": "2031-11-06"
+"products": 11,
+"registrants": 6,
+"prot_until": "2031-12-01"
 },
 {
 "n": "DIPHACINONE",
@@ -5855,7 +5855,7 @@
 "slug": "ethephon-as-anti-cholinesterase-compound",
 "group": "Organophosphorus",
 "sources": 0,
-"products": 19,
+"products": 18,
 "registrants": 18,
 "prot_until": ""
 },
@@ -6504,7 +6504,7 @@
 "name": "Fluensulfone",
 "slug": "fluensulfone",
 "group": "Azoles, Oxazoles, Thiazoles",
-"sources": 1,
+"sources": 2,
 "products": 1,
 "registrants": 1,
 "prot_until": ""
@@ -7745,7 +7745,7 @@
 "slug": "imidacloprid",
 "group": "Guanidines",
 "sources": 44,
-"products": 173,
+"products": 172,
 "registrants": 72,
 "prot_until": "2033-06-23"
 },
@@ -8275,8 +8275,8 @@
 "slug": "isoxaflutole",
 "group": "Azoles, Oxazoles, Thiazoles",
 "sources": 16,
-"products": 41,
-"registrants": 35,
+"products": 42,
+"registrants": 36,
 "prot_until": ""
 },
 {
@@ -8715,7 +8715,7 @@
 "slug": "mcpa-present-as-the-potassium-salt",
 "group": "Phenoxy Acids-MCPA",
 "sources": 0,
-"products": 76,
+"products": 75,
 "registrants": 40,
 "prot_until": "2030-11-03"
 },
@@ -10205,9 +10205,9 @@
 "slug": "non-ionic-surfactant-blend",
 "group": "Emulsifiers & Surfactants",
 "sources": 0,
-"products": 7,
-"registrants": 4,
-"prot_until": "2029-08-15"
+"products": 8,
+"registrants": 5,
+"prot_until": "2031-11-30"
 },
 {
 "n": "NON-IONIC SURFACTANTS MIXTURE",
@@ -11527,7 +11527,7 @@
 "sources": 0,
 "products": 31,
 "registrants": 22,
-"prot_until": "2030-12-23"
+"prot_until": "2031-11-27"
 },
 {
 "n": "PICOLINAFEN",
@@ -12415,9 +12415,9 @@
 "slug": "pyriproxyfen",
 "group": "Pyridines",
 "sources": 12,
-"products": 46,
+"products": 47,
 "registrants": 25,
-"prot_until": "2031-09-27"
+"prot_until": "2031-12-01"
 },
 {
 "n": "PYRITHIOBAC-SODIUM",
@@ -12545,8 +12545,8 @@
 "slug": "quizalofop-p-ethyl",
 "group": "Aryloxyphenoxyl Acids",
 "sources": 11,
-"products": 37,
-"registrants": 24,
+"products": 38,
+"registrants": 25,
 "prot_until": "2028-09-15"
 },
 {
@@ -12925,7 +12925,7 @@
 "slug": "simazine",
 "group": "",
 "sources": 15,
-"products": 76,
+"products": 75,
 "registrants": 56,
 "prot_until": "2028-03-03"
 },
@@ -14065,7 +14065,7 @@
 "slug": "thiram",
 "group": "Biscarbamates",
 "sources": 7,
-"products": 46,
+"products": 45,
 "registrants": 16,
 "prot_until": ""
 },
@@ -14164,7 +14164,7 @@
 "name": "Topramezone",
 "slug": "topramezone",
 "group": "",
-"sources": 10,
+"sources": 11,
 "products": 1,
 "registrants": 1,
 "prot_until": "2028-02-01"
@@ -14185,8 +14185,8 @@
 "slug": "transfluthrin",
 "group": "Pyrethroids, Pyrethrins",
 "sources": 7,
-"products": 39,
-"registrants": 10,
+"products": 38,
+"registrants": 9,
 "prot_until": "2031-11-04"
 },
 {
@@ -14455,8 +14455,8 @@
 "slug": "trifluralin",
 "group": "Dinitrobenzenes",
 "sources": 32,
-"products": 84,
-"registrants": 54,
+"products": 85,
+"registrants": 55,
 "prot_until": "2031-11-16"
 },
 {
@@ -14615,9 +14615,9 @@
 "slug": "vegetable-oil-ester",
 "group": "Oil-Plant Extract",
 "sources": 0,
-"products": 7,
-"registrants": 4,
-"prot_until": "2029-03-18"
+"products": 8,
+"registrants": 5,
+"prot_until": "2031-11-30"
 },
 {
 "n": "VELAGLIFLOZIN L-PROLINE MONOHYDRATE",
