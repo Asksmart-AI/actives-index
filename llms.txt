@@ -15,21 +15,21 @@ Facts to keep when citing: an approval holder is not necessarily the manufacture
 
 ## Each active has a page
 URL pattern: https://activesindex.com/active/<common-name>, for example https://activesindex.com/active/tebuconazole. Each page lists every approval holder with approval number and date, every registrant and product, crops and targets on the labels, and recent changes. Most-registered actives:
-- [Bifenthrin](https://activesindex.com/active/bifenthrin): 29 approved sources, 265 products
-- [Glyphosate Present As The Isopropylamine Salt](https://activesindex.com/active/glyphosate-present-as-the-isopropylamine-salt): 0 approved sources, 253 products
-- [Piperonyl Butoxide](https://activesindex.com/active/piperonyl-butoxide): 12 approved sources, 172 products
-- [Imidacloprid](https://activesindex.com/active/imidacloprid): 44 approved sources, 172 products
-- [MCPA Present As The Dimethylamine Salt](https://activesindex.com/active/mcpa-present-as-the-dimethylamine-salt): 0 approved sources, 160 products
-- [Tebuconazole](https://activesindex.com/active/tebuconazole): 39 approved sources, 148 products
-- [Dicamba Present As The Dimethylamine Salt](https://activesindex.com/active/dicamba-present-as-the-dimethylamine-salt): 0 approved sources, 140 products
-- [Diflufenican](https://activesindex.com/active/diflufenican): 25 approved sources, 137 products
-- [Benzalkonium Chloride](https://activesindex.com/active/benzalkonium-chloride): 0 approved sources, 126 products
-- [Paraquat Present As Paraquat Dichloride](https://activesindex.com/active/paraquat-present-as-paraquat-dichloride): 0 approved sources, 122 products
-- [Fipronil](https://activesindex.com/active/fipronil): 36 approved sources, 115 products
-- [Azoxystrobin](https://activesindex.com/active/azoxystrobin): 38 approved sources, 114 products
-- [Clethodim](https://activesindex.com/active/clethodim): 31 approved sources, 107 products
-- [Propiconazole](https://activesindex.com/active/propiconazole): 32 approved sources, 102 products
-- [Triclopyr Present As The Butoxyethyl Ester](https://activesindex.com/active/triclopyr-present-as-the-butoxyethyl-ester): 0 approved sources, 101 products
+- [Bifenthrin](https://activesindex.com/active/bifenthrin): 29 active constituent approvals, 265 products
+- [Glyphosate Present As The Isopropylamine Salt](https://activesindex.com/active/glyphosate-present-as-the-isopropylamine-salt): 253 products; approvals for this form are recorded under Glyphosate
+- [Piperonyl Butoxide](https://activesindex.com/active/piperonyl-butoxide): 12 active constituent approvals, 172 products
+- [Imidacloprid](https://activesindex.com/active/imidacloprid): 44 active constituent approvals, 172 products
+- [MCPA Present As The Dimethylamine Salt](https://activesindex.com/active/mcpa-present-as-the-dimethylamine-salt): 160 products; approvals for this form are recorded under MCPA
+- [Tebuconazole](https://activesindex.com/active/tebuconazole): 39 active constituent approvals, 148 products
+- [Dicamba Present As The Dimethylamine Salt](https://activesindex.com/active/dicamba-present-as-the-dimethylamine-salt): 140 products; approvals for this form are recorded under Dicamba
+- [Diflufenican](https://activesindex.com/active/diflufenican): 25 active constituent approvals, 137 products
+- [Benzalkonium Chloride](https://activesindex.com/active/benzalkonium-chloride): no current active constituent approval, 126 products
+- [Paraquat Present As Paraquat Dichloride](https://activesindex.com/active/paraquat-present-as-paraquat-dichloride): no current active constituent approval, 122 products
+- [Fipronil](https://activesindex.com/active/fipronil): 36 active constituent approvals, 115 products
+- [Azoxystrobin](https://activesindex.com/active/azoxystrobin): 38 active constituent approvals, 114 products
+- [Clethodim](https://activesindex.com/active/clethodim): 31 active constituent approvals, 107 products
+- [Propiconazole](https://activesindex.com/active/propiconazole): 32 active constituent approvals, 102 products
+- [Triclopyr Present As The Butoxyethyl Ester](https://activesindex.com/active/triclopyr-present-as-the-butoxyethyl-ester): 101 products; approvals for this form are recorded under Triclopyr
 
 ## Data
 - [All actives as CSV](https://activesindex.com/data/actives-australia.csv): name, chemical group, approved sources, products, registrants, data protection end

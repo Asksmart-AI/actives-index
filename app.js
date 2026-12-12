@@ -99,6 +99,11 @@
     });
   });
 
+  // ---------- 12-12 全表从首页挪到 actives 页：旧链接 /#explore、/?q=、/?f= 跳过去，查询参数原样带上 ----------
+  if ($('[data-to-actives]') && (location.hash === '#explore' || /[?&](q|f)=/.test(location.search))) {
+    location.replace($('[data-to-actives]').getAttribute('href') + location.search);
+  }
+
   // ---------- 首页：筛选 + 只先显示 50 行 ----------
   var t = $('#t'), q = $('#q'), grp = $('#grp'), count = $('#count'), more = $('#more');
   var LIMIT = 50, expanded = false, mode = 'all';

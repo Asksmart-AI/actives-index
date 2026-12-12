@@ -17,7 +17,7 @@ function MV(en, zh) { return MV_ZH ? zh : en; }
   // 首句里的来源数由 build.py 包在 .mv-n 里（data-n）；和 #t-src 行数对不上就不演（数字一份事实）
   var num = v.querySelector('.mv-n');
   if (!num || +num.getAttribute('data-n') !== N) return;
-  var label = function (k) { return MV_ZH ? k + ' 个批准来源' : k + (k === 1 ? ' approved source' : ' approved sources'); };
+  var label = function (k) { return MV_ZH ? k + ' 个原药批准' : k + (k === 1 ? ' active constituent approval' : ' active constituent approvals'); };
 
   var y0 = 1996, y1 = 2026, cols = y1 - y0 + 1;
   rows.forEach(function (r) { var y = +r.d.slice(0, 4); if (y < y0) y0 = y; });
