@@ -1517,7 +1517,7 @@
 "sources": 3,
 "products": 2,
 "registrants": 2,
-"prot_until": ""
+"prot_until": "2031-12-03"
 },
 {
 "n": "BACILLUS THURINGIENSIS SUBSP. BERLINER VAR. KURSTAKI",
@@ -2895,7 +2895,7 @@
 "slug": "carfentrazone-ethyl",
 "group": "Urea Derivatives",
 "sources": 12,
-"products": 52,
+"products": 53,
 "registrants": 26,
 "prot_until": "2031-03-05"
 },
@@ -3044,9 +3044,9 @@
 "name": "Chlorantraniliprole",
 "slug": "chlorantraniliprole",
 "group": "Benzamides",
-"sources": 47,
-"products": 53,
-"registrants": 30,
+"sources": 48,
+"products": 54,
+"registrants": 31,
 "prot_until": "2033-12-12"
 },
 {
@@ -3706,7 +3706,7 @@
 "group": "Pyridine",
 "sources": 0,
 "products": 52,
-"registrants": 39,
+"registrants": 40,
 "prot_until": "2031-11-02"
 },
 {
@@ -3777,7 +3777,7 @@
 "sources": 13,
 "products": 16,
 "registrants": 7,
-"prot_until": "2031-10-09"
+"prot_until": "2031-12-04"
 },
 {
 "n": "CLOVE OIL",
@@ -6947,7 +6947,7 @@
 "sources": 37,
 "products": 85,
 "registrants": 62,
-"prot_until": "2031-11-09"
+"prot_until": "2031-12-08"
 },
 {
 "n": "GLUFOSINATE-AMMONIUM (MANUFACTURING CONCENTRATE)",
@@ -7145,7 +7145,7 @@
 "slug": "glyphosate-present-as-the-isopropylamine-salt",
 "group": "Glycine",
 "sources": 0,
-"products": 252,
+"products": 253,
 "registrants": 94,
 "prot_until": ""
 },
@@ -7166,7 +7166,7 @@
 "group": "Glycine",
 "sources": 0,
 "products": 43,
-"registrants": 36,
+"registrants": 37,
 "prot_until": "2031-08-06"
 },
 {
@@ -7205,7 +7205,7 @@
 "slug": "glyphosate-present-as-the-potassium-salt",
 "group": "Glycine",
 "sources": 0,
-"products": 97,
+"products": 98,
 "registrants": 54,
 "prot_until": "2035-04-17"
 },
@@ -7345,7 +7345,7 @@
 "slug": "haloxyfop-present-as-haloxyfop-p-methyl-ester",
 "group": "Phenoxy Acids-Ester",
 "sources": 0,
-"products": 14,
+"products": 15,
 "registrants": 12,
 "prot_until": ""
 },
@@ -9197,7 +9197,7 @@
 "sources": 7,
 "products": 27,
 "registrants": 12,
-"prot_until": "2031-11-24"
+"prot_until": "2031-12-07"
 },
 {
 "n": "METALDEHYDE",
@@ -9405,7 +9405,7 @@
 "slug": "methyl-ethyl-esters-of-free-fatty-acids-from-canola-oi",
 "group": "Acid-Fatty",
 "sources": 0,
-"products": 9,
+"products": 10,
 "registrants": 8,
 "prot_until": ""
 },
@@ -10195,8 +10195,8 @@
 "slug": "non-ionic-surfactant",
 "group": "Emulsifiers & Surfactants-Noni",
 "sources": 0,
-"products": 12,
-"registrants": 11,
+"products": 13,
+"registrants": 12,
 "prot_until": "2030-10-20"
 },
 {
@@ -12797,7 +12797,7 @@
 "sources": 2,
 "products": 4,
 "registrants": 1,
-"prot_until": "2028-04-12"
+"prot_until": "2031-12-07"
 },
 {
 "n": "SELENIUM SODIUM EDTA",
@@ -14175,8 +14175,8 @@
 "slug": "tralkoxydim",
 "group": "Cyclohexanedione Oximes",
 "sources": 7,
-"products": 23,
-"registrants": 22,
+"products": 24,
+"registrants": 23,
 "prot_until": ""
 },
 {
